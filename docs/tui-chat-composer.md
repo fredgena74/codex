@@ -11,6 +11,14 @@ Paste-burst detector:
 
 - `codex-rs/tui/src/bottom_pane/paste_burst.rs`
 
+## macOS paste shortcut note
+
+In terminal UIs on macOS, **⌘+V** is often handled by the terminal emulator itself and may not be
+forwarded to the application. Codex’s TUI image paste shortcut is **Ctrl+V** (and under WSL it may
+be **Ctrl+Alt+V** if the terminal intercepts plain Ctrl+V).
+
+If ⌘+V doesn’t work for image paste, try **Ctrl+V** inside the Codex TUI.
+
 ## What problem is being solved?
 
 On some terminals (notably on Windows via `crossterm`), _bracketed paste_ is not reliably surfaced
